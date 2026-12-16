@@ -1,0 +1,5 @@
+/outputs/
+/data/icap_systems.json
+__pycache__/
+*.py[cod]
+.venv/
